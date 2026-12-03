@@ -23,8 +23,8 @@ CI builds and tests on Linux (the `swift` container) and macOS for every pull re
 
 ## How it's written
 
-Although it's hugely inspired by [`ptouch`](https://github.com/nbuchwitz/ptouch) Python library, 
-PTouchKit is written from Brother's public *Raster Command Reference* for the
+PTouchKit owes a lot to the [`ptouch`](https://github.com/nbuchwitz/ptouch) Python
+library, which showed what this printer needs, but it shares no code with it. It is written from Brother's public *Raster Command Reference* for the
 PT-E550W/P750W/P710BT (`cv_pte550wp750wp710bt_eng_raster_102.pdf`). Code
 cites the spec section it implements.
 
